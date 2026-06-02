@@ -153,6 +153,6 @@ This project was developed to:
 
 ## Author
 
-Developed as part of the COE302 Operating Systems coursework.
+Arzu YAPRAK
 
 
